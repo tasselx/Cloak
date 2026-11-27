@@ -4,6 +4,14 @@
 
 Cloak 是一款原生 macOS 视觉隐私保护工具，基于 **Swift + SwiftUI + AppKit** 构建，采用深灰与黑色的 macOS 原生极简设计语言。
 
+## 界面预览
+
+| 应用伪装列表 | 伪装预设库 |
+| :---: | :---: |
+| ![应用伪装列表](docs/screenshots/apps.png) | ![伪装预设库](docs/screenshots/presets.png) |
+| **隐私场景模式** | **偏好与扩展** |
+| ![隐私场景模式](docs/screenshots/modes.png) | ![偏好与扩展](docs/screenshots/settings.png) |
+
 ## MVP 已实现功能
 
 - **一键伪装 / 一键恢复**：无损替换应用图标（`NSWorkspace.setIcon`）及 Dock 悬停应用名称（`com.apple.dock.plist`），**不修改目标应用内部 `Info.plist`，不破坏应用代码签名**，随时一键还原。
