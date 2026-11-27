@@ -1,0 +1,460 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13567C64DD75C382D80DB516 /* DisguisePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96A06CC7DAF83FCA82BCA23 /* DisguisePreset.swift */; };
+		1712F78BEBDE9F419B709F17 /* ModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5E15DBC006FC971C1ECD7EF /* ModesView.swift */; };
+		266C8BDEDE941C5017F2ABA0 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1B821D12EDC0D4E23B66876 /* MainWindowView.swift */; };
+		4F3299A47B234930E4A89DFF /* DockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD64DBFB89B80F18A43455C /* DockService.swift */; };
+		58EF14F885C91B6D3A870C8F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3B71B33E0834FD4C893A5D /* SettingsView.swift */; };
+		5913C80F0479E449FD736E7C /* DisguiseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E7008D1CE045EDA02C79EF /* DisguiseEngine.swift */; };
+		5A4C10472FCED13F428253FB /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52D97A1A61CBBF78CEB6FD5 /* GlobalHotKeyManager.swift */; };
+		686F207B15B3448AC568D0F7 /* AppRuleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B27F6CF3C4FEC976CEE2495 /* AppRuleRow.swift */; };
+		68DAE843B3ED3E4F2F494A25 /* MasterCloakCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7557788F6C86E82308A31B4A /* MasterCloakCard.swift */; };
+		6B660663D573D806C4054E3C /* NotificationPrivacyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2149D71518784EB439C95E /* NotificationPrivacyService.swift */; };
+		743AA72BEA96433B5CF23D9D /* AppDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CEDCC13886FC0B3CC5A7E54 /* AppDiscoveryService.swift */; };
+		7B05C8BBCBA028108BFAA8EB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36304E41C04498B6C7A7EC44 /* AppDelegate.swift */; };
+		7F2ABBB36A4A39ADC5CAD3BA /* IconRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409AB6C0CBD0058323AD6C45 /* IconRenderer.swift */; };
+		8C3B5EC2B06535DB2EFED8B7 /* CloakStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD3F55247E87472424B84810 /* CloakStore.swift */; };
+		96ECA3FFF9C420532BCE605B /* CloakLogoMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC5440D4FDCEB87DF89841C /* CloakLogoMark.swift */; };
+		972CA1158085190C9537FA7C /* CloakedAppItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BDC7879F9C2E1C5EC4463F0 /* CloakedAppItem.swift */; };
+		AEFDCC4AFE0870326FF997A0 /* EditDisguiseSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A2CC4C5625A76AD981595A /* EditDisguiseSheet.swift */; };
+		BC7C38864F76726ECCE7F311 /* MenuBarShieldService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FFC5E6853B5E4D1CA3CD19E /* MenuBarShieldService.swift */; };
+		BDD78B34FC102343139A5A9A /* AddAppSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92548F302EC06D2DCE43AC4D /* AddAppSheet.swift */; };
+		CFFBD2C823186DDE00D98349 /* PrivacyMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9430CFBF0CB54159112F026E /* PrivacyMode.swift */; };
+		E0109138AA623446B3E79930 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2636D5EDD9863499A3636C66 /* Assets.xcassets */; };
+		E2FCE809C118547D5F28CA78 /* PresetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 403ED5A063BBFDB0C9EEA115 /* PresetsView.swift */; };
+		EF0C7B6213ED1AD9439DADFF /* CloakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B041CF56A1B1EC5FECC8A33 /* CloakApp.swift */; };
+		F39A048ADA01F76EDA135CEB /* PersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73409D4126E931A15176C05B /* PersistenceStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00476423CB3358CE16755A0D /* Cloak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cloak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B27F6CF3C4FEC976CEE2495 /* AppRuleRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRuleRow.swift; sourceTree = "<group>"; };
+		0BDC7879F9C2E1C5EC4463F0 /* CloakedAppItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloakedAppItem.swift; sourceTree = "<group>"; };
+		1B041CF56A1B1EC5FECC8A33 /* CloakApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloakApp.swift; sourceTree = "<group>"; };
+		1D3B71B33E0834FD4C893A5D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2636D5EDD9863499A3636C66 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2CEDCC13886FC0B3CC5A7E54 /* AppDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDiscoveryService.swift; sourceTree = "<group>"; };
+		36304E41C04498B6C7A7EC44 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3D2149D71518784EB439C95E /* NotificationPrivacyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPrivacyService.swift; sourceTree = "<group>"; };
+		403ED5A063BBFDB0C9EEA115 /* PresetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsView.swift; sourceTree = "<group>"; };
+		409AB6C0CBD0058323AD6C45 /* IconRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconRenderer.swift; sourceTree = "<group>"; };
+		5FFC5E6853B5E4D1CA3CD19E /* MenuBarShieldService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarShieldService.swift; sourceTree = "<group>"; };
+		73409D4126E931A15176C05B /* PersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceStore.swift; sourceTree = "<group>"; };
+		7557788F6C86E82308A31B4A /* MasterCloakCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasterCloakCard.swift; sourceTree = "<group>"; };
+		92548F302EC06D2DCE43AC4D /* AddAppSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAppSheet.swift; sourceTree = "<group>"; };
+		9430CFBF0CB54159112F026E /* PrivacyMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyMode.swift; sourceTree = "<group>"; };
+		A2A2CC4C5625A76AD981595A /* EditDisguiseSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDisguiseSheet.swift; sourceTree = "<group>"; };
+		A52D97A1A61CBBF78CEB6FD5 /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		A96A06CC7DAF83FCA82BCA23 /* DisguisePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisguisePreset.swift; sourceTree = "<group>"; };
+		BCD4DA7752881848C73D31F5 /* Cloak.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Cloak.entitlements; sourceTree = "<group>"; };
+		BD3F55247E87472424B84810 /* CloakStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloakStore.swift; sourceTree = "<group>"; };
+		BFC5440D4FDCEB87DF89841C /* CloakLogoMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloakLogoMark.swift; sourceTree = "<group>"; };
+		C5E7008D1CE045EDA02C79EF /* DisguiseEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisguiseEngine.swift; sourceTree = "<group>"; };
+		CFD64DBFB89B80F18A43455C /* DockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockService.swift; sourceTree = "<group>"; };
+		D1B821D12EDC0D4E23B66876 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		D5E15DBC006FC971C1ECD7EF /* ModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModesView.swift; sourceTree = "<group>"; };
+		E8EF9E4C5C126C0D87AC7BC3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		017FCD98E511DD7152D2F1C3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				36304E41C04498B6C7A7EC44 /* AppDelegate.swift */,
+				1B041CF56A1B1EC5FECC8A33 /* CloakApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2CC2D8D19075563E8E2EB9D8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2CEDCC13886FC0B3CC5A7E54 /* AppDiscoveryService.swift */,
+				C5E7008D1CE045EDA02C79EF /* DisguiseEngine.swift */,
+				CFD64DBFB89B80F18A43455C /* DockService.swift */,
+				A52D97A1A61CBBF78CEB6FD5 /* GlobalHotKeyManager.swift */,
+				409AB6C0CBD0058323AD6C45 /* IconRenderer.swift */,
+				5FFC5E6853B5E4D1CA3CD19E /* MenuBarShieldService.swift */,
+				3D2149D71518784EB439C95E /* NotificationPrivacyService.swift */,
+				73409D4126E931A15176C05B /* PersistenceStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		56B76A7DE42E361C18FCDFBA /* Cloak */ = {
+			isa = PBXGroup;
+			children = (
+				BCD4DA7752881848C73D31F5 /* Cloak.entitlements */,
+				017FCD98E511DD7152D2F1C3 /* App */,
+				646857AC109AFDD3A9D6D26D /* Models */,
+				C438644E178B87FF4C46C335 /* Resources */,
+				2CC2D8D19075563E8E2EB9D8 /* Services */,
+				C63A6772965CE0070BE07889 /* ViewModels */,
+				C0DC4542A4303B50DC893CB9 /* Views */,
+			);
+			path = Cloak;
+			sourceTree = "<group>";
+		};
+		646857AC109AFDD3A9D6D26D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0BDC7879F9C2E1C5EC4463F0 /* CloakedAppItem.swift */,
+				A96A06CC7DAF83FCA82BCA23 /* DisguisePreset.swift */,
+				9430CFBF0CB54159112F026E /* PrivacyMode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		941C3AE44F43AEF2BEE0264E = {
+			isa = PBXGroup;
+			children = (
+				56B76A7DE42E361C18FCDFBA /* Cloak */,
+				E535479A4E2FB2FF251E1479 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BDE1D5691698377251E3CD11 /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				92548F302EC06D2DCE43AC4D /* AddAppSheet.swift */,
+				A2A2CC4C5625A76AD981595A /* EditDisguiseSheet.swift */,
+			);
+			path = Sheets;
+			sourceTree = "<group>";
+		};
+		C0DC4542A4303B50DC893CB9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D1B821D12EDC0D4E23B66876 /* MainWindowView.swift */,
+				D5E15DBC006FC971C1ECD7EF /* ModesView.swift */,
+				403ED5A063BBFDB0C9EEA115 /* PresetsView.swift */,
+				1D3B71B33E0834FD4C893A5D /* SettingsView.swift */,
+				D8A265A36533009ABFF3D5B3 /* Components */,
+				BDE1D5691698377251E3CD11 /* Sheets */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C438644E178B87FF4C46C335 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2636D5EDD9863499A3636C66 /* Assets.xcassets */,
+				E8EF9E4C5C126C0D87AC7BC3 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C63A6772965CE0070BE07889 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BD3F55247E87472424B84810 /* CloakStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D8A265A36533009ABFF3D5B3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				0B27F6CF3C4FEC976CEE2495 /* AppRuleRow.swift */,
+				BFC5440D4FDCEB87DF89841C /* CloakLogoMark.swift */,
+				7557788F6C86E82308A31B4A /* MasterCloakCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E535479A4E2FB2FF251E1479 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00476423CB3358CE16755A0D /* Cloak.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42BEE877DCA9C2886E184BAD /* Cloak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76EBE0DC05BBC2D6954031D3 /* Build configuration list for PBXNativeTarget "Cloak" */;
+			buildPhases = (
+				D68B3EE9FD220CC48430457A /* Sources */,
+				85864F7AAF9A2D04076C4BB1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Cloak;
+			packageProductDependencies = (
+			);
+			productName = Cloak;
+			productReference = 00476423CB3358CE16755A0D /* Cloak.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0B7DB9BAB386140C5B85233D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42BEE877DCA9C2886E184BAD = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 31C0D692CBFC19DB333271F1 /* Build configuration list for PBXProject "Cloak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 941C3AE44F43AEF2BEE0264E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E535479A4E2FB2FF251E1479 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42BEE877DCA9C2886E184BAD /* Cloak */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		85864F7AAF9A2D04076C4BB1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0109138AA623446B3E79930 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D68B3EE9FD220CC48430457A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BDD78B34FC102343139A5A9A /* AddAppSheet.swift in Sources */,
+				7B05C8BBCBA028108BFAA8EB /* AppDelegate.swift in Sources */,
+				743AA72BEA96433B5CF23D9D /* AppDiscoveryService.swift in Sources */,
+				686F207B15B3448AC568D0F7 /* AppRuleRow.swift in Sources */,
+				EF0C7B6213ED1AD9439DADFF /* CloakApp.swift in Sources */,
+				96ECA3FFF9C420532BCE605B /* CloakLogoMark.swift in Sources */,
+				8C3B5EC2B06535DB2EFED8B7 /* CloakStore.swift in Sources */,
+				972CA1158085190C9537FA7C /* CloakedAppItem.swift in Sources */,
+				5913C80F0479E449FD736E7C /* DisguiseEngine.swift in Sources */,
+				13567C64DD75C382D80DB516 /* DisguisePreset.swift in Sources */,
+				4F3299A47B234930E4A89DFF /* DockService.swift in Sources */,
+				AEFDCC4AFE0870326FF997A0 /* EditDisguiseSheet.swift in Sources */,
+				5A4C10472FCED13F428253FB /* GlobalHotKeyManager.swift in Sources */,
+				7F2ABBB36A4A39ADC5CAD3BA /* IconRenderer.swift in Sources */,
+				266C8BDEDE941C5017F2ABA0 /* MainWindowView.swift in Sources */,
+				68DAE843B3ED3E4F2F494A25 /* MasterCloakCard.swift in Sources */,
+				BC7C38864F76726ECCE7F311 /* MenuBarShieldService.swift in Sources */,
+				1712F78BEBDE9F419B709F17 /* ModesView.swift in Sources */,
+				6B660663D573D806C4054E3C /* NotificationPrivacyService.swift in Sources */,
+				F39A048ADA01F76EDA135CEB /* PersistenceStore.swift in Sources */,
+				E2FCE809C118547D5F28CA78 /* PresetsView.swift in Sources */,
+				CFFBD2C823186DDE00D98349 /* PrivacyMode.swift in Sources */,
+				58EF14F885C91B6D3A870C8F /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		483997E14CFC520C5D192019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Cloak/Cloak.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Cloak/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloakapp.Cloak;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A2234BE1F2802BA017FAEC0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = Cloak;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		DDEDB01343DF27A2F43176C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Cloak;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		DF955F9CB1A909F7699B12B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Cloak/Cloak.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Cloak/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloakapp.Cloak;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		31C0D692CBFC19DB333271F1 /* Build configuration list for PBXProject "Cloak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDEDB01343DF27A2F43176C1 /* Debug */,
+				A2234BE1F2802BA017FAEC0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		76EBE0DC05BBC2D6954031D3 /* Build configuration list for PBXNativeTarget "Cloak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				483997E14CFC520C5D192019 /* Debug */,
+				DF955F9CB1A909F7699B12B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0B7DB9BAB386140C5B85233D /* Project object */;
+}
